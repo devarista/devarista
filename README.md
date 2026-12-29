@@ -15,9 +15,9 @@
 
 Frontend engineer with **5+ years** building modern web apps with React, Next.js and TypeScript.
 
-Runs an AI content studio end-to-end: programmatic video with **Remotion**, automated **YouTube → Instagram** publishing, daily tech content, and self-hosted infra on VPS + Docker + Tailscale.
+Runs an AI content studio end-to-end: [crowndev-studio](https://github.com/devarista/crowndev-studio) takes a topic from research to finished vertical video with a team of role agents, automated **YouTube → Instagram** publishing, daily tech content, and self-hosted infra on VPS + Docker + Tailscale.
 
-- 🎬 **Remotion-Videos** — programmatic video creation
+- 🎬 **[crowndev-studio](https://github.com/devarista/crowndev-studio)** — AI video studio for short vertical videos: topic in, finished MP4 + thumbnail + publishing text out
 - 📺 **The Tech Professor** — daily shorts on Rust rewrites, AI coding agents & dev tools: [@the_techprofessor](https://www.youtube.com/@the_techprofessor)
 - ⚙️ **CMS publish service** — custom Node.js backend for multi-platform publishing + calendar sync
 - 🌐 Building in public at [crowndev.tech](https://crowndev.tech)
